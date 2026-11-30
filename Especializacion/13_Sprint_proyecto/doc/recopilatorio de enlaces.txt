@@ -7,3 +7,5 @@ https://www.datosabiertos.miteco.gob.es/es/catalogo-de-datos.html
 https://www.meteo.cat/wpweb/serveis/dades-obertes/
 https://www.meteoalarm.org/es/live/page/website-guide#list
 eumetsat
+https://cds.climate.copernicus.eu/datasets
+https://emergency.copernicus.eu/
