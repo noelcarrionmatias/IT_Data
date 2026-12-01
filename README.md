@@ -41,10 +41,13 @@ Analítica de datos en Python: Desarrollo de procesos ETL, transformación y an�
 ### Sprint 9:
 Visualización de datos: Python como herramienta de análisis visual para interpretar datos y extraer conclusiones de valor para el negocio. El enfoque principal está en el criterio analítico y el storytelling basado en datos. Google Colab como motor principal.
 
-### Sprint 10: (pendiente)
+### Sprint 10:
+Consumo de datos desde una API REST: Consultar, manipular y almacenar datos utiliando peticiones HTTPS interpretando códigos de estado y transformar la información recibida.
 
-### Sprint 11: (pendiente)
+### Sprint 11:
+Power BI: Introducción e indicadores. Habilidades y conocimientos necesarios para la creación de dashboards con lenguaje DAX y técnicas de transformación de datos.
 
-### Sprint 12: (pendiente)
+### Sprint 12: (en proceso)
+Visualizaciones e informes con Power BI: Dominar la variedad de visualizaciones en Power BI y su aplicación en diferentes contextos. Profundizar en los conocimientos en DAX. Habilidades para diseño y publicación de informes interactivos.
 
 ## Proyecto: (pendiente)
