@@ -1,0 +1,851 @@
+empresa_id,ciudad,sector,tamano,superficie_m2,num_empleados,horario_actividad
+E0001,Bilbao,Comercio,Micro,160,6,Comercial
+E0002,Sevilla,Hostelería,Pequeña,375,11,Extendido
+E0003,Barcelona,Logística,Pequeña,1355,19,Extendido
+E0004,Sevilla,Comercio,Micro,165,4,Comercial
+E0005,Barcelona,Hostelería,Micro,100,4,Extendido
+E0006,Madrid,Industria ligera,Mediana,2115,30,Extendido
+E0007,Madrid,Oficinas,Micro,135,8,Oficina
+E0008,Valencia,Oficinas,Mediana,760,38,Oficina
+E0009,Madrid,Hostelería,Pequeña,405,16,Extendido
+E0010,Barcelona,Comercio,Micro,110,3,Comercial
+E0011,Málaga,Oficinas,Micro,110,6,Oficina
+E0012,Barcelona,Comercio,Pequeña,315,8,Comercial
+E0013,Madrid,Hostelería,Pequeña,265,10,Extendido
+E0014,Barcelona,Logística,Pequeña,2280,23,24h
+E0015,Zaragoza,Logística,Micro,525,5,Extendido
+E0016,Barcelona,Hostelería,Pequeña,480,14,Extendido
+E0017,Madrid,Oficinas,Pequeña,390,24,Oficina
+E0018,Valencia,Hostelería,Micro,205,7,24h
+E0019,Málaga,Comercio,Pequeña,250,7,Comercial
+E0020,Zaragoza,Oficinas,Pequeña,485,18,Oficina
+E0021,Barcelona,Logística,Mediana,5250,57,24H 
+E0022,Valencia,Industria ligera,Pequeña,2105,28,24h
+E0023,Barcelona,Oficinas,Micro,110,5,Oficina
+E0024,Barcelona,Logística,Mediana,4935,39,Extendido
+E0025,Valencia,Oficinas,Micro,95,4, comercial
+E0026,Barcelona,Hostelería,Mediana,995,32,Extendido
+E0027,Sevilla,Oficinas,Pequeña,325,16,Oficina
+E0028,Bilbao,Oficinas,Pequeña,520,33,Oficina
+E0029,Zaragoza,Industria ligera,Micro,480,8,Extendido
+E0030,Madrid,Oficinas,Pequeña,285,14,Oficina
+E0031,Zaragoza,Logística,Pequeña,1545,14,24h
+E0032,Madrid,Hostelería,Mediana,820,32,24h
+E0033,Zaragoza,Industria ligera,Mediana,4070,69,Extendido
+E0034,Sevilla,Logística,Pequeña,1510,13,Extendido
+E0035,Madrid,Oficinas,Pequeña,340,20,Oficina
+E0036,Málaga,Oficinas,Micro,125,6,Oficina
+E0037,Bilbao,Logística,Micro,505,4,Extendido
+E0038,Madrid,Hostelería,Pequeña,500,17,Extendido
+E0039,Barcelona,Hostelería,Pequeña,710,22,Extendido
+E0040,Sevilla,Oficinas,Micro,110,6,Oficina
+E0041,Málaga,Comercio,Micro,135,3,Comercial
+E0042,Madrid,Oficinas,Pequeña,360,20,Oficina
+E0043,Madrid,Comercio,Micro,115,3,Comercial
+E0044,Barcelona,Oficinas,Mediana,620,52,Oficina
+E0045,Valencia,Hostelería,Micro,150,5,Comercial
+E0046,Sevilla,Oficinas,Micro,55,3,EXTENDIDO 
+E0047,Valencia,Logística,Mediana,1780,15, 24h
+E0048,Valencia,Comercio,Pequeña,420,13,Comercial
+E0049,Valencia,Logística,Micro,745,8,24h
+E0050,Barcelona,Logística,Pequeña,1785,15,Extendido
+E0051,Barcelona,Oficinas,Micro,125,5,Oficina
+E0052,Madrid,Logística,Mediana,3520,38,Extendido
+E0053,Madrid,Oficinas  ,Pequeña,465,22,Oficina
+E0054,Madrid,Oficinas,Micro,75,3,Oficina
+E0055,Bilbao,Hostelería,Mediana,860,25,Extendido
+E0056,Madrid,Oficinas,Micro,90,4, oficina
+E0057,Barcelona,Comercio,Micro,170,4,Comercial
+E0058,Valencia, oficinas,Micro,140,6,Extendido
+E0059,Madrid,Hostelería,Pequeña,420,16,Extendido
+E0060,Sevilla,Oficinas,Micro,105,6,Comercial
+E0061,Madrid,Industria ligera,Mediana,3160,48,Comercial
+E0062,Madrid,Oficinas,Micro,150,7,Comercial
+E0063,Barcelona,Oficinas,Micro,190,11,Oficina
+E0064,Valencia,Hostelería,Micro,215,7,Extendido
+E0065,Sevilla,Hostelería,Micro,180,6,Extendido
+E0066,Valencia, hostelería,Pequeña,590,18,Comercial
+E0067,Valencia,Logística,Pequeña,1810,17,24h
+E0068,Valencia,Hostelería,Micro,230,10,Extendido
+E0069,Bilbao,Industria ligera,Micro,375,8,24h
+E0070,Valencia,Comercio,Pequeña,330,8,Extendido
+E0071,Sevilla,Comercio,Micro,120,3,Comercial
+E0072,Valencia,Oficinas,Micro,160,6,Oficina
+E0073,Zaragoza,Comercio,Micro,75,2,Comercial
+E0074,Madrid,Industria ligera,Micro,465,6,Extendido
+E0075,Málaga,Oficinas,Mediana,1500,59,Oficina
+E0076,Madrid,Hostelería,Micro,225,9,Extendido
+E0077,Barcelona,Comercio,Pequeña,370,9,Extendido
+E0078,Valencia,Comercio,Pequeña,330,11,Comercial
+E0079,Valencia,Hostelería,Pequeña,640,29,Extendido
+E0080,Málaga,Comercio,Pequeña,260,8,Comercial
+E0081,Bilbao,Industria ligera,Micro,645,12,Extendido
+E0082,Sevilla,Oficinas,Micro,105,5,Comercial
+E0083,Madrid,COMERCIO ,Micro,80,2,Extendido
+E0084,Zaragoza, oficinas,Micro,145,6,Oficina
+E0085,Barcelona,Oficinas,Micro,180,13,Oficina
+E0086,Bilbao,Oficinas,Micro,110,6,Oficina
+E0087,Madrid, oficinas,Mediana,725,31,Oficina
+E0088,Barcelona,Oficinas,Pequeña,490,23,Comercial
+E0089,Sevilla,Oficinas,Micro,105,6,Oficina
+E0090,Madrid,Hostelería,Micro,170,7,Extendido
+E0091,Valencia,Oficinas,Micro,115,7,Oficina
+E0092,Madrid,Comercio,Pequeña,245,6,Extendido
+E0093,Valencia,Logística,Micro,720,6,24H 
+E0094,Barcelona,Industria ligera,Mediana,2975,50,Extendido
+E0095,Barcelona,Comercio,Pequeña,355,10,Comercial
+E0096,Sevilla,Oficinas,Micro,130,8,Oficina
+E0097,Zaragoza,HOSTELERÍA ,Pequeña,380,14,Comercial
+E0098,Valencia,Logística,Pequeña,1715,16,Extendido
+E0099,Barcelona,Oficinas,Pequeña,310,15,Oficina
+E0100,Zaragoza,Oficinas,Mediana,990,47,Oficina
+E0101,Sevilla,Oficinas,Micro,50,3,Oficina
+E0102,Bilbao,Industria ligera,Pequeña,1330,21,Extendido
+E0103,Madrid,Oficinas,Micro,125,6,Oficina
+E0104,Zaragoza,Comercio,Micro,120,3,Extendido
+E0105,Madrid,Oficinas,Micro,150,8,OFICINA 
+E0106,Barcelona,Oficinas,Pequeña,290,17,Oficina
+E0107,Barcelona,Hostelería,Pequeña,340,14,Comercial
+E0108,Zaragoza,Comercio,Micro,115,3,Comercial
+E0109,Zaragoza,Comercio,Mediana,1280,39,COMERCIAL 
+E0110,Bilbao,Comercio,Micro,150,3,Comercial
+E0111,Barcelona,Logística,Micro,1020,14,Extendido
+E0112,Bilbao,Hostelería,Micro,120,4,Comercial
+E0113,Valencia,HOSTELERÍA ,Pequeña,445,15,Extendido
+E0114,Barcelona,Oficinas,Micro,165,5,Comercial
+E0115,Sevilla,Industria ligera,Micro,565,10,Extendido
+E0116,Zaragoza,Logística,Pequeña,1825,20,24h
+E0117,Barcelona,Oficinas,Pequeña,380,20,Oficina
+E0118,Zaragoza,Logística,Mediana,3120,27,24h
+E0119,Valencia,Hostelería,Mediana,845,35,24h
+E0120,Madrid,Oficinas,Micro,165,7,Oficina
+E0121,Madrid,Industria ligera,Micro,565,8,24h
+E0122,Málaga,Comercio,Micro,120,3,Comercial
+E0123,Barcelona,Comercio,Micro,100,3,Comercial
+E0124,Zaragoza,Hostelería,Micro,145,7,Extendido
+E0125,Barcelona,Logística,Mediana,3935,32,Extendido
+E0126,Bilbao,Industria ligera,Pequeña,1125,20,24h
+E0127,Madrid,Logística,Pequeña,1215,11,24h
+E0128,Madrid,Logística,Mediana,5110,65,24h
+E0129,Málaga,Logística,Micro,895,8,Extendido
+E0130,Barcelona,Comercio,Micro,150,5,Comercial
+E0131,Madrid,Oficinas,Micro,70,3,Oficina
+E0132,Bilbao,Comercio,Micro,155,4,Comercial
+E0133,Barcelona,Logística,Micro,615,8,24h
+E0134,Málaga,Oficinas,Micro,175,8,Oficina
+E0135,Málaga,Hostelería,Pequeña,710,19,Extendido
+E0136,Madrid,Comercio,Micro,180,5,Comercial
+E0137,Madrid,Oficinas,Micro,135,6,Oficina
+E0138,Valencia,Hostelería,Micro,120,4,Extendido
+E0139,Bilbao,Oficinas,Micro,145,7,Oficina
+E0140,Sevilla,Logística,Mediana,3705,42,Extendido
+E0141,Madrid,Hostelería,Micro,225,7,Comercial
+E0142,Madrid,Oficinas,Micro,175,8,Comercial
+E0143,Málaga,Oficinas,Pequeña,460,25,Oficina
+E0144,Valencia,Comercio,Micro,140,4,Comercial
+E0145,Barcelona,Oficinas,Micro,105,6,Comercial
+E0146,Barcelona,Hostelería,Micro,175,7,Extendido
+E0147,Málaga,Comercio,Pequeña,540,14,Comercial
+E0148,Barcelona,Logística,Pequeña,1760,14,Extendido
+E0149,Valencia,Comercio,Micro,205,4,Extendido
+E0150,Barcelona,Comercio,Micro,115,3,Comercial
+E0151,Valencia,Oficinas,Pequeña,320,17,Oficina
+E0152,Bilbao,Oficinas,Pequeña,400,20,Oficina
+E0153,Zaragoza,Logística,Micro,970,13,24h
+E0154,Barcelona,Oficinas,Micro,85,4,Oficina
+E0155,Valencia,Oficinas,Pequeña,375,16,Oficina
+E0156,Madrid,Oficinas,Mediana,790,42,Comercial
+E0157,Barcelona,Logística,Mediana,3485,40,Extendido
+E0158,Bilbao,Logística,Pequeña,1655,16,Extendido
+E0159,Sevilla,Logística,Pequeña,2250,22,Extendido
+E0160,Bilbao,Industria ligera,Micro,1010,19,Extendido
+E0161,Sevilla,Oficinas,Mediana,645,32,Oficina
+E0162,Bilbao,Comercio,Micro,120,3,Extendido
+E0163,Barcelona,Logística,Mediana,6420,64, extendido
+E0164,Barcelona,Comercio,Micro,115,3,Comercial
+E0165,Barcelona,Logística,Mediana,5460,48,Extendido
+E0166,Valencia,Industria ligera,Pequeña,1275,21,Oficina
+E0167,Valencia,Oficinas,Pequeña,435,21,Oficina
+E0168,Barcelona,Hostelería,Pequeña,485,17,Extendido
+E0169,Barcelona,Hostelería,Mediana,985,34,24h
+E0170,Bilbao,Oficinas,Pequeña,425,30,Oficina
+E0171,Barcelona,Oficinas,Micro,195,9,Oficina
+E0172,Zaragoza,Comercio,Micro,100,3,Comercial
+E0173,Madrid,Oficinas,Pequeña,355,22,Oficina
+E0174,Madrid,Comercio,Pequeña,260,8,Comercial
+E0175,Barcelona,Logística,Mediana,5315,41,24h
+E0176,Madrid,Industria ligera,Pequeña,2010,29,24h
+E0177,Sevilla,Comercio,Pequeña,435,12,Comercial
+E0178,Sevilla,Comercio,Micro,125,3,Comercial
+E0179,Valencia,Oficinas,Micro,130,5,Extendido
+E0180,Málaga,Hostelería,Micro,175,6,Extendido
+E0181,Sevilla,Comercio,Mediana,1095,28,Extendido
+E0182,Bilbao,Industria ligera,Mediana,4610,76,Comercial
+E0183,Valencia,Oficinas,Mediana,1255,73,Oficina
+E0184,Madrid,Hostelería,Mediana,1085,44,Extendido
+E0185,Barcelona,Logística,Mediana,3060,29,Extendido
+E0186,Zaragoza,Oficinas,Micro,145,9,Comercial
+E0187,Zaragoza,Industria ligera,Pequeña,1900,35,Extendido
+E0188,Barcelona,Oficinas,Mediana,995,49,Oficina
+E0189,Bilbao,Industria ligera,Pequeña,1680,24,Extendido
+E0190,Madrid,Oficinas,Micro,170,10,Oficina
+E0191,Valencia,Logística,Pequeña,1710,16,24h
+E0192,Sevilla,Oficinas,Micro,160,9,Comercial
+E0193,Málaga,Comercio,Micro,110,2,Extendido
+E0194,Valencia,Oficinas,Pequeña,685,40,Oficina
+E0195,Barcelona,Industria ligera,Micro,560,8,Extendido
+E0196,Barcelona,INDUSTRIA LIGERA ,Pequeña,1305,15,Extendido
+E0197,Bilbao,Comercio,Pequeña,270,8,Comercial
+E0198,Valencia,Hostelería,Pequeña,560,21,Extendido
+E0199,Madrid,Logística,Micro,485,5,24h
+E0200,Bilbao, hostelería,Pequeña,470,20,Comercial
+E0201,Valencia,Oficinas,Pequeña,570,31,Oficina
+E0202,Valencia,Hostelería,Micro,215,8,Extendido
+E0203,Barcelona,Industria ligera,Pequeña,1505,22,Extendido
+E0204,Málaga,Oficinas,Mediana,735,36,Oficina
+E0205,Bilbao,Comercio,Micro,90,2,Comercial
+E0206,Sevilla,Industria ligera,Pequeña,1290,20,Extendido
+E0207,Madrid,Oficinas,Pequeña,305,21,Extendido
+E0208,Barcelona,Comercio,Micro,80,2,Comercial
+E0209,Barcelona,Logística,Mediana,4925,39,Extendido
+E0210,Zaragoza,Logística,Pequeña,1600,16,24h
+E0211,Barcelona,Comercio,Micro,75,2,Comercial
+E0212,Barcelona,Hostelería,Mediana,1130,33,Extendido
+E0213,Barcelona,Industria ligera,Mediana,4415,61,Comercial
+E0214,Sevilla,Logística,Micro,680,5,Extendido
+E0215,Bilbao,Industria ligera,Mediana,3330,64,Extendido
+E0216,Zaragoza,Comercio,Micro,75,2,Comercial
+E0217,Madrid,Hostelería,Micro,255,8,Extendido
+E0218,Bilbao,HOSTELERÍA ,Micro,120,4,Comercial
+E0219,Málaga,Oficinas,Pequeña,350,24,Oficina
+E0220,Bilbao,Comercio,Pequeña,320,8,Extendido
+E0221,Valencia,Oficinas,Micro,105,5,Oficina
+E0222,Sevilla,Comercio,Pequeña,295,7,Comercial
+E0223,Sevilla,Logística,Pequeña,2035,22,24h
+E0224,Valencia,Industria ligera,Pequeña,1095,18,Oficina
+E0225,Zaragoza,Industria ligera,Mediana,3090,40,Extendido
+E0226,Barcelona,Comercio,Pequeña,380,12,Comercial
+E0227,Bilbao,Hostelería,Pequeña,275,9,Extendido
+E0228,Málaga,Hostelería,Pequeña,445,19,Extendido
+E0229,Zaragoza,Oficinas,Pequeña,440,19,Oficina
+E0230,Madrid,Comercio,Pequeña,260,8,Comercial
+E0231,Sevilla,Oficinas,Micro,70,4,Comercial
+E0232,Zaragoza,Logística,Pequeña,2670,30,24h
+E0233,Bilbao,Oficinas,Pequeña,435,24,Oficina
+E0234,Sevilla,Oficinas,Micro,225,15,Comercial
+E0235,Málaga,Industria ligera,Mediana,3675,50,Extendido
+E0236,Madrid,Comercio,Micro,120,3,Comercial
+E0237,Málaga,Oficinas,Mediana,1190,63,Oficina
+E0238,Valencia,Logística,Mediana,4270,31,24h
+E0239,Barcelona,Oficinas,Pequeña,420,18,Oficina
+E0240,Barcelona,Comercio,Micro,135,4,Comercial
+E0241,Málaga, comercio,Pequeña,285,8,Comercial
+E0242,Barcelona,Oficinas,Pequeña,350,17,Oficina
+E0243,Málaga,Comercio,Micro,65,2,Comercial
+E0244,Bilbao,Industria ligera,Mediana,1885,28,24h
+E0245,Madrid,Logística,Mediana,5575,44,Extendido
+E0246,Málaga,Oficinas,Micro,100,5, oficina
+E0247,Barcelona,Logística,Mediana,5570,38,24h
+E0248,Bilbao,Industria ligera,Pequeña,2055,30,24h
+E0249,Barcelona,Hostelería,Mediana,1660,40,Extendido
+E0250,Barcelona,Industria ligera,Micro,595,13,Extendido
+E0251,Barcelona,Comercio,Mediana,660,18,Comercial
+E0252,Málaga,Hostelería,Pequeña,220,8,Extendido
+E0253,Sevilla,Logística,Micro,620,5,24h
+E0254,Valencia,Industria ligera,Pequeña,1500,23,24h
+E0255,Madrid,Comercio,Micro,110,3,Oficina
+E0256,Madrid,Industria ligera,Pequeña,1570,21,24h
+E0257,Málaga,Comercio,Micro,100,3,Comercial
+E0258,Madrid,Comercio,Micro,115,3,Comercial
+E0259,Madrid,Logística,Mediana,3200,39,Extendido
+E0260,Bilbao,Comercio,Micro,160,3,Comercial
+E0261,Madrid,Comercio,Micro,105,3,Comercial
+E0262,Zaragoza,Industria ligera,Pequeña,915,16,Comercial
+E0263,Zaragoza,Logística,Micro,590,4,Extendido
+E0264,Barcelona,Hostelería,Micro,175,5,Extendido
+E0265,Barcelona,Comercio,Micro,115,3,Comercial
+E0266,Barcelona,Hostelería,Micro,245,6,Extendido
+E0267,Valencia, oficinas,Pequeña,370,17,Comercial
+E0268,Bilbao,Logística,Mediana,5075,52,24h
+E0269,Valencia,Oficinas,Mediana,680,35,Oficina
+E0270,Barcelona,Industria ligera,Mediana,4135,66,24h
+E0271,Zaragoza,Comercio,Micro,80,2,Comercial
+E0272,Madrid,Oficinas,Pequeña,290,13,Extendido
+E0273,Barcelona,Logística,Pequeña,1130,14,24h
+E0274,Málaga,Oficinas,Pequeña,435,22,Oficina
+E0275,Sevilla, comercio,Pequeña,305,8,Comercial
+E0276,Valencia,Oficinas,Micro,110,7,Oficina
+E0277,Madrid,Industria ligera,Mediana,2590,59,Extendido
+E0278,Barcelona, comercio,Pequeña,195,5,Comercial
+E0279,Bilbao,Oficinas,Pequeña,380,17,Oficina
+E0280,Barcelona,Oficinas,Micro,150,8,Oficina
+E0281,Barcelona,Comercio,Micro,180,4,Comercial
+E0282,Madrid,Logística,Pequeña,2325,17,24h
+E0283,Zaragoza,Industria ligera,Pequeña,1060,16,24h
+E0284,Zaragoza,Hostelería,Pequeña,665,20,Extendido
+E0285,Barcelona,Oficinas,Micro,130,5,Oficina
+E0286,Valencia,Industria ligera,Micro,490,7,Extendido
+E0287,Barcelona,Comercio,Micro,140,3,Comercial
+E0288,Barcelona,Hostelería,Micro,230,10,24h
+E0289,Madrid,OFICINAS ,Pequeña,425,18,Oficina
+E0290,Madrid,Oficinas,Pequeña,525,17,Oficina
+E0291,Barcelona,Comercio,Micro,215,6,Comercial
+E0292,Barcelona,Logística,Mediana,5485,44,Comercial
+E0293,Zaragoza,Logística,Mediana,5670,62,Comercial
+E0294,Barcelona,Comercio,Pequeña,495,11,Comercial
+E0295,Bilbao,Hostelería,Micro,185,8,24h
+E0296,Barcelona,Oficinas,Micro,240,11,Oficina
+E0297,Madrid,Comercio,Pequeña,240,7,Comercial
+E0298,Sevilla,Oficinas,Pequeña,380,19,Oficina
+E0299,Madrid,LOGÍSTICA ,Mediana,2835,22,Extendido
+E0300,Bilbao,Hostelería  ,Micro,175,7,Extendido
+E0301,Málaga,Comercio,Micro,115,3,Oficina
+E0302,Valencia,Hostelería,Pequeña,350,11,24h
+E0303,Bilbao,Logística,Pequeña,1505,11,24h
+E0304,Sevilla,Oficinas,Micro,130,7,Oficina
+E0305,Madrid,Comercio,Pequeña,500,19, comercial
+E0306,Sevilla,Hostelería,Micro,170,6,Comercial
+E0307,Sevilla,Comercio,Micro,130,4,Comercial
+E0308,Madrid,Comercio,Micro,115,3,Comercial
+E0309,Zaragoza,Oficinas,Pequeña,300,14,Oficina
+E0310,Sevilla,Hostelería,Micro,190,8,Comercial
+E0311,Málaga,Hostelería,Micro,275,9,Extendido
+E0312,Bilbao,Logística,Pequeña,1520,14,24H 
+E0313,Barcelona,Logística,Pequeña,1440,13,24h
+E0314,Valencia,Comercio,Micro,140,4,Comercial
+E0315,Barcelona,Hostelería,Pequeña,445,14,Extendido
+E0316,Málaga,Logística,Mediana,3580,32,24h
+E0317,Madrid,Oficinas,Micro,120,6,Oficina
+E0318,Madrid,Industria ligera,Pequeña,1695,24,Extendido
+E0319,Madrid,Oficinas,Micro,115,6,Oficina
+E0320,Valencia,Logística,Pequeña,2630,23,Extendido
+E0321,Valencia,Comercio,Pequeña,410,13,Extendido
+E0322,Zaragoza,Industria ligera,Pequeña,1680,25,Extendido
+E0323,Barcelona,Comercio,Micro,165,5,Comercial
+E0324,Madrid,Comercio,Micro,115,3,Comercial
+E0325,Madrid,Oficinas,Micro,175,8, oficina
+E0326,Sevilla,Comercio,Pequeña,265,7,Oficina
+E0327,Málaga,Comercio,Micro,140,3,Comercial
+E0328,Bilbao,Hostelería,Micro,160,4,Comercial
+E0329,Madrid,Logística,Mediana,5560,39,24h
+E0330,Sevilla,Comercio,Pequeña,280,7,Comercial
+E0331,Madrid,Comercio,Micro,100,2,Comercial
+E0332,Valencia,Hostelería,Micro,275,7,Comercial
+E0333,Zaragoza,Logística,Mediana,4350,56,24h
+E0334,Barcelona,Comercio,Micro,135,4,Comercial
+E0335,Bilbao,Industria ligera,Pequeña,1835,18,Extendido
+E0336,Málaga,Comercio,Pequeña,250,7,Extendido
+E0337,Madrid,Hostelería,Mediana,1410,42,Comercial
+E0338,Málaga,Hostelería,Pequeña,505,18,24h
+E0339,Sevilla,Oficinas,Micro,205,15,Oficina
+E0340,Bilbao,Industria ligera,Pequeña,1010,20,Extendido
+E0341,Bilbao,Comercio,Micro,130,3,Extendido
+E0342,Valencia,Oficinas,Pequeña,295,19,Oficina
+E0343,Barcelona,Hostelería,Pequeña,380,18,Extendido
+E0344,Barcelona,COMERCIO ,Pequeña,295,8,Comercial
+E0345,Málaga,Comercio,Pequeña,320,9,Comercial
+E0346,Barcelona, comercio,Pequeña,350,7,Comercial
+E0347,Bilbao,Oficinas,Micro,85,6,Comercial
+E0348,Zaragoza,Hostelería,Mediana,1085,32,Extendido
+E0349,Madrid,Logística,Mediana,4790,46,24h
+E0350,Málaga,Comercio,Mediana,765,13,Comercial
+E0351,Barcelona,Industria ligera,Pequeña,1500,25,Extendido
+E0352,Barcelona,Oficinas,Micro,165,8,Comercial
+E0353,Bilbao,Oficinas,Pequeña,415,17,Oficina
+E0354,Bilbao,Oficinas,Pequeña,380,16,Oficina
+E0355,Barcelona,Hostelería,Micro,155,7,Comercial
+E0356,Madrid,Hostelería,Pequeña,380,11,Extendido
+E0357,Madrid,Oficinas,Micro,150,7,Oficina
+E0358,Madrid,Hostelería,Micro,235,10,24h
+E0359,Barcelona,Industria ligera,Pequeña,1045,14,Extendido
+E0360,Barcelona,Industria ligera,Micro,495,9,Extendido
+E0361,Madrid,Industria ligera,Pequeña,1360,20,Extendido
+E0362,Barcelona,Logística,Pequeña,2490,27,24h
+E0363,Barcelona,Oficinas,Micro,125,5,24h
+E0364,Barcelona,Oficinas,Pequeña,270,12,Extendido
+E0365,Barcelona,Comercio,Pequeña,430,15,Extendido
+E0366,Madrid,Oficinas,Pequeña,300,15,Oficina
+E0367,Barcelona,Hostelería,Mediana,665,26,Extendido
+E0368,Málaga,Hostelería,Pequeña,435,15,Extendido
+E0369,Sevilla,Hostelería,Micro,160,8,Extendido
+E0370,Sevilla,Hostelería,Pequeña,465,17,Extendido
+E0371,Málaga,Comercio,Pequeña,330,8,Oficina
+E0372,Barcelona,Comercio,Pequeña,375,11,Comercial
+E0373,Valencia,Oficinas,Mediana,1040,51,Oficina
+E0374,Valencia,Hostelería,Mediana,1095,52, 24h
+E0375,Madrid,Hostelería,Pequeña,305,10,Extendido
+E0376,Madrid,Industria ligera,Micro,440,6,Extendido
+E0377,Madrid,Oficinas,Micro,145,9,Oficina
+E0378,Madrid,Hostelería,Pequeña,365,18,Comercial
+E0379,Málaga,Oficinas,Micro,135,7,Oficina
+E0380,Barcelona,Hostelería,Pequeña,705,21,Comercial
+E0381,Málaga,Hostelería,Pequeña,345,15,Extendido
+E0382,Valencia,Hostelería,Micro,170,5,Extendido
+E0383,Málaga,Industria ligera,Micro,535,8,Extendido
+E0384,Barcelona,Logística,Mediana,5110,42,EXTENDIDO 
+E0385,Barcelona,Comercio,Micro,105,3,Comercial
+E0386,Valencia,Industria ligera,Mediana,3560,50,Oficina
+E0387,Madrid,Industria ligera,Mediana,4110,57,Extendido
+E0388,Madrid,Logística,Pequeña,1770,18,24h
+E0389,Zaragoza,Logística,Pequeña,1390,18,24h
+E0390,Valencia,Logística,Pequeña,2530,28,24h
+E0391,Barcelona,Comercio,Pequeña,390,10,Comercial
+E0392,Madrid,Oficinas,Micro,170,9,Oficina
+E0393,Málaga,Comercio,Micro,115,3,Comercial
+E0394,Valencia,Hostelería,Pequeña,445,17,24h
+E0395,Sevilla,Hostelería,Pequeña,375,13,Extendido
+E0396,Barcelona,Oficinas,Pequeña,245,13,Oficina
+E0397,Barcelona,Oficinas,Pequeña,360,17,Oficina
+E0398,Valencia,Oficinas,Micro,125,7,Oficina
+E0399,Barcelona,Industria ligera,Pequeña,720,13,EXTENDIDO 
+E0400,Valencia,Hostelería,Pequeña,535,19,Comercial
+E0401,Sevilla,Industria ligera,Mediana,3710,51,Extendido
+E0402,Bilbao,Hostelería,Pequeña,645,26,Extendido
+E0403,Bilbao,Oficinas,Micro,100,5,Oficina
+E0404,Málaga,Hostelería,Micro,155,5,Extendido
+E0405,Madrid,Oficinas,Mediana,1640,74,Oficina
+E0406,Barcelona,Industria ligera,Micro,840,12,Extendido
+E0407,Bilbao,Oficinas,Pequeña,380,22,Oficina
+E0408,Madrid,Industria ligera,Pequeña,1185,13,24h
+E0409,Madrid,Comercio  ,Micro,65,2,Comercial
+E0410,Barcelona,Logística,Mediana,5850,61,Extendido
+E0411,Barcelona,Hostelería,Pequeña,425,16,Extendido
+E0412,Málaga,HOSTELERÍA ,Mediana,955,38,Extendido
+E0413,Málaga,Logística,Mediana,4050,48,24h
+E0414,Sevilla,Oficinas,Micro,90,4,Extendido
+E0415,Valencia,Comercio,Micro,105,2,Comercial
+E0416,Málaga,Industria ligera,Mediana,5080,80,Extendido
+E0417,Sevilla,Logística,Pequeña,1705,14, 24h
+E0418,Madrid,Oficinas  ,Pequeña,550,19,Oficina
+E0419,Bilbao,Industria ligera,Micro,580,8,Extendido
+E0420,Madrid,Comercio,Micro,110,3,Comercial
+E0421,Barcelona,Comercio  ,Micro,125,3,Comercial
+E0422,Sevilla,Comercio,Micro,90,2,Comercial
+E0423,Zaragoza,Oficinas  ,Micro,105,4,Oficina
+E0424,Barcelona,Hostelería,Pequeña,505,14,Extendido
+E0425,Barcelona,Logística,Pequeña,2105,16,24h
+E0426,Sevilla,Comercio,Micro,95,3,Comercial
+E0427,Bilbao,Industria ligera,Micro,525,8,24h
+E0428,Barcelona,Industria ligera,Mediana,3930,71,Extendido
+E0429,Barcelona,Hostelería,Pequeña,435,15,Extendido
+E0430,Sevilla,Industria ligera,Mediana,3650,44,24h
+E0431,Zaragoza,Comercio,Pequeña,340,9,Comercial
+E0432,Zaragoza,Hostelería,Pequeña,285,11,Extendido
+E0433,Málaga,Logística,Mediana,5135,41,24h
+E0434,Barcelona,Comercio,Micro,110,3,Comercial
+E0435,Sevilla, hostelería,Pequeña,440,15,Extendido
+E0436,Barcelona,Hostelería,Micro,155,6,Comercial
+E0437,Zaragoza,Comercio,Micro,170,5,Comercial
+E0438,Málaga,Oficinas  ,Mediana,610,32,Oficina
+E0439,Madrid, oficinas,Pequeña,295,17,Comercial
+E0440,Bilbao,Industria ligera,Mediana,2675,46,Extendido
+E0441,Barcelona,Oficinas,Pequeña,470,30,Oficina
+E0442,Bilbao,Industria ligera,Mediana,4090,60,Extendido
+E0443,Madrid,Hostelería,Pequeña,385,13,Extendido
+E0444,Málaga,Comercio,Micro,95,2,Comercial
+E0445,Valencia,Logística,Pequeña,1270,11, extendido
+E0446,Barcelona,Comercio,Micro,130,4,Extendido
+E0447,Bilbao,Industria ligera,Mediana,2620,44,Extendido
+E0448,Madrid,Comercio,Micro,100,3,Comercial
+E0449,Valencia,Comercio,Micro,75,2,Comercial
+E0450,Bilbao,Oficinas,Micro,110,6,Oficina
+E0451,Barcelona,Oficinas,Mediana,715,35,Oficina
+E0452,Zaragoza,Comercio,Pequeña,300,8,Comercial
+E0453,Barcelona,Oficinas,Pequeña,310,19,Oficina
+E0454,Barcelona,Comercio,Mediana,490,13,Comercial
+E0455,Barcelona,Hostelería,Pequeña,440,18,Extendido
+E0456,Sevilla,Logística,Pequeña,2480,24,24h
+E0457,Madrid,Comercio,Micro,100,3,Comercial
+E0458,Barcelona,Logística,Pequeña,1470,14,Extendido
+E0459,Barcelona,Logística,Pequeña,2080,24,Extendido
+E0460,Valencia,Logística,Pequeña,1705,16,24h
+E0461,Madrid,Hostelería,Micro,150,5,24h
+E0462,Bilbao,Oficinas,Pequeña,500,25,Oficina
+E0463,Barcelona,Hostelería,Pequeña,455,18,Extendido
+E0464,Málaga,Oficinas,Micro,90,4,Oficina
+E0465,Málaga,Oficinas,Micro,95,5,Oficina
+E0466,Valencia,Comercio,Pequeña,365,11,Comercial
+E0467,Bilbao, comercio,Micro,100,3,Comercial
+E0468,Madrid,Oficinas,Micro,225,10,Oficina
+E0469,Zaragoza,Oficinas,Pequeña,240,13,Oficina
+E0470,Barcelona,Industria ligera,Pequeña,1070,15,Extendido
+E0471,Barcelona,Comercio,Pequeña,210,5,Comercial
+E0472,Madrid,Logística,Pequeña,2045,19,24h
+E0473,Barcelona,Industria ligera,Pequeña,1065,14,24h
+E0474,Madrid,Comercio,Micro,90,2,Comercial
+E0475,Barcelona,Comercio,Micro,90,2,Comercial
+E0476,Bilbao,Industria ligera,Mediana,3020,50,24h
+E0477,Bilbao,Logística,Pequeña,1325,13,24h
+E0478,Sevilla,Hostelería,Micro,160,6,Extendido
+E0479,Madrid,Industria ligera,Pequeña,975,14,24h
+E0480,Sevilla,Comercio,Pequeña,210,8,Comercial
+E0481,Bilbao,Comercio,Pequeña,375,9,Comercial
+E0482,Madrid,Oficinas,Micro,115,4,OFICINA 
+E0483,Madrid,Industria ligera,Mediana,4625,57,Extendido
+E0484,Madrid,Industria ligera,Mediana,2605,38,Extendido
+E0485,Barcelona,Logística,Mediana,3625,44,24h
+E0486,Barcelona,Hostelería,Micro,265,9,Extendido
+E0487,Valencia,Comercio,Micro,105,3,Extendido
+E0488,Madrid,Comercio,Micro,145,4,Extendido
+E0489,Bilbao,Industria ligera,Mediana,2885,40,Extendido
+E0490,Barcelona,Oficinas,Mediana,795,48,Oficina
+E0491,Barcelona,Hostelería,Pequeña,380,14,24h
+E0492,Barcelona,Logística,Mediana,5645,57,24h
+E0493,Madrid,Oficinas,Pequeña,335,18,Comercial
+E0494,Valencia,Logística,Micro,545,5,24h
+E0495,Barcelona,Comercio,Pequeña,230,6,Comercial
+E0496,Barcelona,Industria ligera,Pequeña,1135,21,Extendido
+E0497,Barcelona,Industria ligera,Pequeña,2105,22,Extendido
+E0498,Madrid,Logística,Pequeña,1470,17,Extendido
+E0499,Barcelona,LOGÍSTICA ,Mediana,4830,47,24h
+E0500,Sevilla,Oficinas,Micro,140,6,Oficina
+E0501,Barcelona,Hostelería,Micro,145,5,Extendido
+E0502,Madrid,Oficinas,Pequeña,425,24,Oficina
+E0503,Barcelona,Hostelería,Pequeña,310,9,Extendido
+E0504,Madrid,Hostelería,Pequeña,805,25,Extendido
+E0505,Málaga,Oficinas,Mediana,1120,59,Oficina
+E0506,Zaragoza,Industria ligera,Pequeña,1005,15,Extendido
+E0507,Bilbao,Logística,Pequeña,1725,20,24h
+E0508,Barcelona,Industria ligera,Mediana,3105,47,Comercial
+E0509,Zaragoza,Industria ligera,Mediana,2810,34,24h
+E0510,Bilbao,Oficinas,Micro,170,8,Oficina
+E0511,Sevilla,Hostelería,Micro,120,4,Extendido
+E0512,Sevilla,Oficinas,Pequeña,345,16,Oficina
+E0513,Madrid,Oficinas,Pequeña,215,13,OFICINA 
+E0514,Madrid,Oficinas,Micro,155,9,Oficina
+E0515,Madrid,OFICINAS ,Pequeña,340,16,Oficina
+E0516,Bilbao,Hostelería,Micro,205,8,24h
+E0517,Barcelona,Oficinas,Micro,155,7,Oficina
+E0518,Bilbao,Industria ligera,Micro,500,8,Extendido
+E0519,Valencia,Industria ligera,Mediana,3710,54,24h
+E0520,Madrid,Hostelería,Micro,145,5,Extendido
+E0521,Valencia,Industria ligera,Mediana,3195,44,Comercial
+E0522,Valencia,Logística,Pequeña,1510,20,24h
+E0523,Bilbao,Logística,Pequeña,2810,26,24h
+E0524,Barcelona,Logística,Pequeña,1955,26,24h
+E0525,Valencia,Oficinas,Pequeña,410,18,Oficina
+E0526,Barcelona,Comercio,Mediana,610,19,Comercial
+E0527,Barcelona,Hostelería,Micro,175,6,Extendido
+E0528,Madrid,Logística,Mediana,4050,28,24h
+E0529,Valencia,Industria ligera,Pequeña,855,12,Extendido
+E0530,Bilbao,Oficinas,Pequeña,390,28,Extendido
+E0531,Valencia,Logística,Micro,645,6,24h
+E0532,Madrid,Logística,Pequeña,1640,14,Extendido
+E0533,Málaga,Comercio,Micro,60,2,Comercial
+E0534,Sevilla,Comercio,Pequeña,285,6,Comercial
+E0535,Bilbao,Comercio,Micro,150,4,Extendido
+E0536,Barcelona,Industria ligera,Pequeña,1800,21,Extendido
+E0537,Valencia,Oficinas,Micro,105,6,Comercial
+E0538,Barcelona,Comercio,Pequeña,380,11,Extendido
+E0539,Madrid,Industria ligera,Pequeña,1325,20,Extendido
+E0540,Málaga,Oficinas,Micro,130,7,Oficina
+E0541,Barcelona,Oficinas,Micro,95,4,Oficina
+E0542,Barcelona,Oficinas,Pequeña,445,17,Oficina
+E0543,Barcelona,Logística,Micro,625,6,Extendido
+E0544,Barcelona,Industria ligera,Pequeña,1190,20,Extendido
+E0545,Zaragoza,Hostelería,Micro,185,5,Extendido
+E0546,Barcelona,Comercio,Pequeña,305,8,Comercial
+E0547,Zaragoza,Logística,Mediana,4965,42,24h
+E0548,Madrid,Oficinas,Micro,130,8,Oficina
+E0549,Bilbao,Industria ligera,Pequeña,895,14,24h
+E0550,Madrid,Hostelería  ,Micro,170,5,Extendido
+E0551,Madrid,Comercio,Pequeña,300,8,Comercial
+E0552,Barcelona,Oficinas,Pequeña,410,25,Oficina
+E0553,Bilbao,Industria ligera,Pequeña,1190,16,Extendido
+E0554,Bilbao,Logística,Pequeña,1565,14,24h
+E0555,Barcelona,Comercio,Pequeña,305,7,Extendido
+E0556,Barcelona,Comercio,Micro,185,4,Comercial
+E0557,Madrid,Oficinas,Micro,120,5,Oficina
+E0558,Zaragoza,Hostelería,Pequeña,260,10,Extendido
+E0559,Sevilla,Industria ligera,Micro,450,6,Extendido
+E0560,Madrid,Hostelería,Pequeña,450,16,Extendido
+E0561,Zaragoza,Logística,Mediana,5630,49,Oficina
+E0562,Barcelona,Hostelería,Pequeña,320,12,Extendido
+E0563,Bilbao,Logística,Mediana,5285,58,24h
+E0564,Bilbao,Hostelería,Micro,185,6,Comercial
+E0565,Zaragoza,Comercio,Micro,65,2,Comercial
+E0566,Madrid,Industria ligera,Mediana,4950,85,Extendido
+E0567,Madrid,Oficinas,Mediana,1075,59,Oficina
+E0568,Zaragoza,Oficinas,Pequeña,525,25,Oficina
+E0569,Málaga,Logística,Mediana,3285,34,Extendido
+E0570,Zaragoza,Logística,Micro,655,7,24h
+E0571,Bilbao,Comercio,Micro,140,4,Comercial
+E0572,Sevilla,Comercio,Micro,115,4,Comercial
+E0573,Madrid,Logística,Mediana,2905,40,24h
+E0574,Madrid,Hostelería,Micro,110,3,Comercial
+E0575,Sevilla,Comercio,Micro,170,4,Comercial
+E0576,Barcelona,Comercio,Pequeña,495,11,Comercial
+E0577,Madrid,Logística,Pequeña,2955,27,Oficina
+E0578,Barcelona,Industria ligera,Micro,415,6,Extendido
+E0579,Valencia,OFICINAS ,Mediana,1180,68,Oficina
+E0580,Valencia,Hostelería,Pequeña,525,27,Comercial
+E0581,Bilbao,Logística,Mediana,3110,30,24h
+E0582,Zaragoza,Logística,Micro,410,4,Extendido
+E0583,Madrid,Oficinas  ,Pequeña,385,19,Oficina
+E0584,Valencia,Oficinas,Micro,250,18,Oficina
+E0585,Valencia,Oficinas,Micro,165,11,Extendido
+E0586,Barcelona,Comercio,Mediana,620,18,Comercial
+E0587,Madrid,Oficinas,Pequeña,340,19,Oficina
+E0588,Valencia,Hostelería,Pequeña,580,23,Comercial
+E0589,Málaga,Logística,Mediana,3960,34,Extendido
+E0590,Barcelona,Industria ligera,Mediana,2930,41,Extendido
+E0591,Madrid,Oficinas,Micro,105,5,Extendido
+E0592,Barcelona,Logística,Micro,665,7,24h
+E0593,Valencia,Oficinas,Micro,85,5, oficina
+E0594,Málaga,Logística,Pequeña,2180,19,24h
+E0595,Barcelona,Oficinas,Micro,125,7,Oficina
+E0596,Bilbao,Industria ligera,Mediana,1810,22,24h
+E0597,Barcelona,Comercio,Micro,110,4,Comercial
+E0598,Barcelona,Comercio,Pequeña,350,9,Comercial
+E0599,Valencia,Logística,Micro,725,6,Extendido
+E0600,Barcelona,Oficinas,Pequeña,270,12,Oficina
+E0601,Valencia,Oficinas,Pequeña,390,23,Oficina
+E0602,Bilbao,Comercio,Pequeña,165,4,COMERCIAL 
+E0603,Madrid,Comercio,Micro,125,3,Oficina
+E0604,Madrid,Comercio,Pequeña,290,7,Extendido
+E0605,Málaga,Industria ligera,Mediana,3130,51,24h
+E0606,Madrid,Industria ligera,Mediana,4240,93,24h
+E0607,Madrid,OFICINAS ,Pequeña,325,16,Oficina
+E0608,Sevilla,Hostelería  ,Pequeña,250,8,Extendido
+E0609,Sevilla,Industria ligera,Pequeña,1470,26,Extendido
+E0610,Sevilla,Oficinas,Micro,95,4,Oficina
+E0611,Valencia,Hostelería,Mediana,1020,34,Extendido
+E0612,Bilbao,Oficinas,Micro,115,9,Oficina
+E0613,Barcelona,Oficinas,Pequeña,415,21,Oficina
+E0614,Málaga,Oficinas,Micro,100,5,Comercial
+E0615,Bilbao,Hostelería,Micro,195,8,Extendido
+E0616,Madrid,Industria ligera,Pequeña,1465,27,Extendido
+E0617,Valencia,Oficinas,Pequeña,590,35,Oficina
+E0618,Valencia,Industria ligera,Pequeña,990,12, extendido
+E0619,Madrid,Comercio,Pequeña,395,11,Comercial
+E0620,Valencia,Hostelería,Micro,190,6,Extendido
+E0621,Madrid,Oficinas,Pequeña,710,26,Oficina
+E0622,Valencia,Industria ligera,Pequeña,1240,18,Comercial
+E0623,Barcelona,Logística,Pequeña,2510,29,Oficina
+E0624,Barcelona,Comercio,Micro,100,2,Comercial
+E0625,Zaragoza,Industria ligera,Mediana,2395,34,24h
+E0626,Barcelona,Logística,Mediana,3730,34,Extendido
+E0627,Madrid,Comercio,Micro,105,2,Comercial
+E0628,Málaga,Hostelería,Micro,250,11,24h
+E0629,Barcelona,Hostelería,Micro,190,7,Extendido
+E0630,Madrid,Comercio,Pequeña,285,9,Comercial
+E0631,Sevilla,Comercio,Micro,90,3,Comercial
+E0632,Madrid,Oficinas,Micro,125,6,Oficina
+E0633,Valencia,COMERCIO ,Pequeña,235,5,Comercial
+E0634,Valencia,Comercio,Mediana,590,15,Comercial
+E0635,Málaga,Oficinas,Pequeña,320,16,Oficina
+E0636,Zaragoza,Industria ligera,Mediana,3695,59,Extendido
+E0637,Bilbao,Oficinas,Micro,125,6,Oficina
+E0638,Valencia,Industria ligera,Mediana,3215,40,Extendido
+E0639,Madrid,Oficinas,Micro,210,15,Extendido
+E0640,Bilbao, industria ligera,Pequeña,1615,26,Extendido
+E0641,Málaga,Hostelería,Pequeña,385,12,Extendido
+E0642,Málaga,Comercio,Micro,110,3,Oficina
+E0643,Barcelona,Oficinas,Pequeña,520,24,Oficina
+E0644,Madrid,Oficinas,Micro,80,3,Comercial
+E0645,Barcelona,Logística,Pequeña,1635,21,Extendido
+E0646,Barcelona,Logística,Pequeña,2365,29,24h
+E0647,Valencia,Oficinas,Micro,180,11,Extendido
+E0648,Barcelona,Oficinas,Micro,130,7,Oficina
+E0649,Barcelona,Industria ligera,Pequeña,1475,20,Extendido
+E0650,Bilbao,Hostelería,Mediana,895,40,Extendido
+E0651,Madrid,Logística,Mediana,5160,59,Extendido
+E0652,Valencia,Industria ligera  ,Pequeña,1015,17,24h
+E0653,Zaragoza,Comercio,Mediana,575,15,Extendido
+E0654,Zaragoza,Industria ligera,Micro,395,6,Extendido
+E0655,Barcelona,Oficinas,Pequeña,335,21,Oficina
+E0656,Sevilla,Hostelería,Micro,155,5,Extendido
+E0657,Madrid,Comercio,Micro,120,3,Comercial
+E0658,Valencia,Hostelería,Pequeña,405,14,Extendido
+E0659,Madrid,Logística,Mediana,5940,58,Extendido
+E0660,Sevilla,Industria ligera,Mediana,3615,55,24h
+E0661,Málaga,Oficinas,Micro,105,6,Oficina
+E0662,Valencia,Comercio,Pequeña,310,10,Comercial
+E0663,Madrid,Oficinas,Micro,90,4,Oficina
+E0664,Madrid,Oficinas,Pequeña,475,27,Oficina
+E0665,Zaragoza,Hostelería,Micro,130,4,Extendido
+E0666,Barcelona,Industria ligera,Pequeña,1360,22,Extendido
+E0667,Sevilla,Oficinas,Pequeña,360,23,Oficina
+E0668,Málaga,Hostelería,Micro,295,9,Comercial
+E0669,Barcelona,Oficinas,Pequeña,340,16,Oficina
+E0670,Madrid,Comercio,Pequeña,415,11,Comercial
+E0671,Madrid,Oficinas,Micro,130,7,Oficina
+E0672,Madrid,Comercio,Mediana,840,19,Comercial
+E0673,Barcelona,Industria ligera,Mediana,3485,51,Extendido
+E0674,Madrid,Industria ligera,Pequeña,1805,30,24h
+E0675,Madrid,Logística,Mediana,8370,94, 24h
+E0676,Barcelona,Oficinas,Pequeña,495,24,Comercial
+E0677,Valencia,Oficinas,Micro,75,5,Oficina
+E0678,Madrid,Comercio,Pequeña,340,7,Comercial
+E0679,Barcelona,Industria ligera,Mediana,3635,48,Extendido
+E0680,Sevilla,Comercio,Micro,150,4,Extendido
+E0681,Sevilla,Hostelería,Pequeña,460,15,Extendido
+E0682,Madrid,Comercio,Pequeña,390,6,Comercial
+E0683,Málaga,Logística,Pequeña,1415,12, 24h
+E0684,Bilbao,Industria ligera  ,Mediana,5305,79,24h
+E0685,Bilbao,Oficinas,Micro,205,10,Extendido
+E0686,Zaragoza,Comercio,Micro,135,4,Extendido
+E0687,Barcelona,Oficinas,Micro,200,9,Oficina
+E0688,Barcelona,Oficinas,Pequeña,350,14,Oficina
+E0689,Barcelona,Oficinas,Pequeña,310,17,Oficina
+E0690,Barcelona,Oficinas,Pequeña,370,15,Oficina
+E0691,Barcelona,Oficinas,Pequeña,210,11,Oficina
+E0692,Barcelona,Logística,Pequeña,1470,13,24h
+E0693,Madrid,OFICINAS ,Micro,80,4,Oficina
+E0694,Madrid,Hostelería,Pequeña,415,18,Extendido
+E0695,Valencia,Industria ligera,Pequeña,1445,25,Extendido
+E0696,Valencia,Hostelería,Micro,185,7,24h
+E0697,Madrid,Comercio,Micro,145,4,Extendido
+E0698,Valencia,Hostelería,Pequeña,530,15,24h
+E0699,Valencia,Hostelería,Micro,220,9,24h
+E0700,Málaga,Hostelería,Mediana,1410,46,Extendido
+E0701,Sevilla,Comercio,Pequeña,370,8,24h
+E0702,Barcelona,Comercio,Pequeña,240,8,Comercial
+E0703,Barcelona,Comercio,Mediana,840,20,Comercial
+E0704,Barcelona,Comercio,Micro,130,4,Extendido
+E0705,Valencia,Hostelería,Pequeña,605,21,Comercial
+E0706,Valencia, hostelería,Pequeña,335,11,Comercial
+E0707,Málaga,Oficinas,Pequeña,350,16,Oficina
+E0708,Madrid,Industria ligera,Pequeña,1435,20,24h
+E0709,Málaga,Hostelería,Mediana,1115,41,Extendido
+E0710,Valencia,Logística,Mediana,4145,28,24h
+E0711,Barcelona,Oficinas,Pequeña,365,18,Oficina
+E0712,Barcelona,Industria ligera,Mediana,2885,56,Extendido
+E0713,Barcelona,Comercio,Micro,105,3,Comercial
+E0714,Bilbao,Oficinas,Micro,90,4,Comercial
+E0715,Barcelona,Oficinas,Mediana,435,21,Comercial
+E0716,Valencia,Hostelería,Pequeña,410,14,Extendido
+E0717,Málaga,Oficinas,Pequeña,420,34,OFICINA 
+E0718,Valencia,Logística,Micro,570,5,Comercial
+E0719,Valencia,Comercio,Micro,130,4,Comercial
+E0720,Barcelona,Comercio,Micro,140,4,Comercial
+E0721,Málaga,Hostelería,Micro,200,7,Extendido
+E0722,Barcelona,Oficinas,Micro,95,5,Oficina
+E0723,Zaragoza,Comercio,Micro,140,4,COMERCIAL 
+E0724,Barcelona,Hostelería,Pequeña,300,9,Extendido
+E0725,Zaragoza,Comercio,Pequeña,280,7,Comercial
+E0726,Zaragoza,Oficinas,Micro,70,3,Oficina
+E0727,Madrid,Logística,Micro,600,5,24h
+E0728,Barcelona,Comercio,Pequeña,320,7,Comercial
+E0729,Sevilla,Oficinas,Micro,105,6,Oficina
+E0730,Zaragoza,Comercio,Micro,90,3,Comercial
+E0731,Barcelona,Comercio,Pequeña,280,7,Comercial
+E0732,Madrid,Logística,Pequeña,2440,22,Extendido
+E0733,Valencia,Industria ligera,Pequeña,1190,19,24h
+E0734,Madrid,Logística,Pequeña,925,9,24h
+E0735,Barcelona,Industria ligera,Mediana,2775,46,Extendido
+E0736,Sevilla,Hostelería,Pequeña,340,13,Extendido
+E0737,Zaragoza,Oficinas,Micro,130,7,Oficina
+E0738,Barcelona,Comercio,Pequeña,355,9,Comercial
+E0739,Barcelona,Logística,Mediana,3215,26,24h
+E0740,Barcelona,Industria ligera  ,Mediana,3805,74,24h
+E0741,Bilbao,Industria ligera,Mediana,3925,44,Extendido
+E0742,Málaga,Hostelería,Micro,160,7,Extendido
+E0743,Barcelona,Oficinas,Micro,120,6,Oficina
+E0744,Barcelona,Comercio,Pequeña,230,7,Comercial
+E0745,Valencia,Hostelería,Pequeña,580,24,Extendido
+E0746,Madrid,Oficinas,Micro,85,4,Oficina
+E0747,Madrid,Hostelería,Pequeña,620,21,Extendido
+E0748,Sevilla,Hostelería,Micro,180,6,Extendido
+E0749,Barcelona,Industria ligera,Mediana,4380,58,Extendido
+E0750,Madrid,Logística  ,Mediana,4300,30,24h
+E0751,Sevilla,Logística,Pequeña,2090,17,24h
+E0752,Barcelona,Logística,Micro,845,7,24h
+E0753,Bilbao,Industria ligera,Pequeña,1505,23,24h
+E0754,Málaga,Oficinas,Pequeña,605,29,Oficina
+E0755,Madrid,Oficinas,Pequeña,600,36,Oficina
+E0756,Bilbao,Industria ligera,Mediana,2215,33,24h
+E0757,Sevilla,Oficinas,Micro,125,7,Oficina
+E0758,Bilbao,Oficinas,Micro,90,6,Comercial
+E0759,Madrid,Oficinas,Pequeña,495,23,Oficina
+E0760,Barcelona,Logística,Pequeña,1475,16,Oficina
+E0761,Valencia,Oficinas,Micro,125,6,Oficina
+E0762,Madrid,Oficinas,Pequeña,415,18,Oficina
+E0763,Valencia,Logística,Pequeña,1715,15,24h
+E0764,Málaga,Industria ligera,Micro,590,9,Comercial
+E0765,Madrid,Hostelería,Pequeña,385,11,Extendido
+E0766,Barcelona,Hostelería,Micro,205,7,Extendido
+E0767,Madrid,Hostelería  ,Micro,275,11,Extendido
+E0768,Málaga,Oficinas,Micro,135,7,Oficina
+E0769,Valencia,Oficinas,Micro,160,8,Comercial
+E0770,Barcelona,Logística,Pequeña,1315,13,Extendido
+E0771,Valencia,Comercio,Micro,145,5,Comercial
+E0772,Málaga,Hostelería,Pequeña,545,19,Extendido
+E0773,Madrid,Comercio,Micro,125,5,Comercial
+E0774,Barcelona,Logística,Micro,655,6,24h
+E0775,Madrid,Industria ligera,Micro,410,5,Extendido
+E0776,Bilbao,Logística,Mediana,4200,44,Extendido
+E0777,Sevilla,Comercio,Pequeña,255,5,Comercial
+E0778,Madrid,Oficinas,Micro,110,5,Oficina
+E0779,Málaga,Comercio,Micro,130,3,Comercial
+E0780,Málaga,Oficinas,Mediana,935,51,Oficina
+E0781,Barcelona,Industria ligera,Mediana,3605,44,Extendido
+E0782,Zaragoza,Logística,Micro,685,6,24h
+E0783,Barcelona,Hostelería,Micro,215,7,Extendido
+E0784,Valencia,Oficinas,Pequeña,195,9,Oficina
+E0785,Valencia,Oficinas,Pequeña,465,22,Oficina
+E0786,Madrid,Oficinas,Pequeña,305,18,Oficina
+E0787,Madrid,Oficinas,Pequeña,565,20,Oficina
+E0788,Sevilla,Oficinas,Micro,110,5,Oficina
+E0789,Sevilla,Industria ligera,Micro,910,12,Extendido
+E0790,Sevilla,Oficinas,Micro,205,11,Oficina
+E0791,Madrid,Oficinas,Pequeña,465,18,Oficina
+E0792,Bilbao,Industria ligera,Mediana,2660,38,Extendido
+E0793,Bilbao,Logística,Mediana,5165,41,Extendido
+E0794,Madrid,Logística,Mediana,5645,48,Extendido
+E0795,Málaga,Industria ligera,Micro,795,13,Extendido
+E0796,Bilbao,Industria ligera,Mediana,5045,79,Oficina
+E0797,Madrid,Comercio,Micro,85,2,Comercial
+E0798,Sevilla,Oficinas,Pequeña,295,15,Extendido
+E0799,Madrid,Oficinas,Micro,120,6,Oficina
+E0800,Barcelona,Industria ligera,Pequeña,1830,22,Extendido
+E0801,Bilbao,Hostelería,Pequeña,635,19,Extendido
+E0802,Barcelona,Comercio,Micro,80,2,Comercial
+E0803,Bilbao,Oficinas,Micro,105,6,Oficina
+E0804,Zaragoza,Industria ligera,Micro,410,7,24h
+E0805,Barcelona,Hostelería,Micro,155,6,Extendido
+E0806,Barcelona,Hostelería,Micro,165,7,EXTENDIDO 
+E0807,Zaragoza,Industria ligera,Pequeña,1335,16,Extendido
+E0808,Barcelona,Hostelería,Mediana,770,27,Extendido
+E0809,Málaga,Oficinas,Micro,130,7,Oficina
+E0810,Madrid,Comercio,Mediana,1090,33,Comercial
+E0811,Málaga,Comercio,Pequeña,255,9,Comercial
+E0812,Madrid,Logística,Mediana,8275,106,24h
+E0813,Valencia,Comercio,Pequeña,445,9,Extendido
+E0814,Zaragoza,Industria ligera,Micro,440,7,Extendido
+E0815,Bilbao,Logística,Pequeña,2170,27,Oficina
+E0816,Madrid,Comercio,Mediana,1040,27,Comercial
+E0817,Zaragoza,Oficinas,Pequeña,305,13,Oficina
+E0818,Barcelona,Oficinas,Mediana,825,41,Oficina
+E0819,Málaga,Comercio,Pequeña,320,10,Comercial
+E0820,Sevilla,Hostelería,Micro,140,5,Extendido
+E0821,Madrid,Oficinas,Pequeña,320,13,Comercial
+E0822,Barcelona,Hostelería,Micro,170,6,Comercial
+E0823,Madrid,Oficinas,Pequeña,275,14,Oficina
+E0824,Barcelona,Oficinas,Pequeña,315,17,Comercial
+E0825,Sevilla,Logística,Mediana,3550,42,24h
+E0826,Bilbao,Industria ligera,Micro,515,6,Extendido
+E0827,Madrid,Industria ligera,Micro,295,6,24h
+E0828,Valencia,Industria ligera,Pequeña,895,17,Extendido
+E0829,Valencia,Industria ligera,Micro,525,7,24h
+E0830,Madrid,Comercio,Micro,165,5,Comercial
+E0831,Madrid,Comercio,Micro,105,2,Comercial
+E0832,Zaragoza,Logística,Pequeña,1790,18,24h
+E0833,Sevilla,Oficinas,Micro,165,9,Comercial
+E0834,Sevilla,Logística,Micro,585,4,24h
+E0835,Sevilla,Oficinas,Micro,215,11,Oficina
+E0836,Madrid,Comercio,Mediana,1075,22,Extendido
+E0837,Sevilla,Hostelería,Micro,190,6,24h
+E0838,Valencia,Hostelería,Pequeña,305,15, extendido
+E0839,Madrid,Comercio,Pequeña,430,13,Comercial
+E0840,Barcelona,Comercio,Micro,155,4,Comercial
+E0841,Barcelona,Comercio,Micro,135,3,Comercial
+E0842,Sevilla,Oficinas,Micro,150,6,Oficina
+E0843,Zaragoza,Industria ligera,Pequeña,910,12,EXTENDIDO 
+E0844,Sevilla,Logística,Pequeña,1815,22,24h
+E0845,Bilbao,Hostelería,Micro,140,6,Extendido
+E0846,Madrid,Oficinas,Mediana,1050,41,Oficina
+E0847,Valencia,Comercio,Micro,130,3,Extendido
+E0848,Madrid,Comercio,Micro,85,3,Comercial
+E0849,Bilbao,Oficinas,Pequeña,265,13,Oficina
+E0850,Valencia,Oficinas,Pequeña,420,18,Oficina

@@ -1,0 +1,7 @@
+tarifa_id,nombre_tarifa,precio_kwh,cuota_fija_mensual,tipo_precio
+T01,Comercial Base,0.196,28.0,Fijo
+T02,Flexible Empresa,0.188,34.0,Variable 
+T03,Nocturna Pro,"0,174",52.0,Variable
+T04,Empresa Plus,0.164,84.0,Fijo
+T05,Verde 100,0.194,46.0,Fijo
+T06,Pyme Simple,0.209,16.0,Fijo

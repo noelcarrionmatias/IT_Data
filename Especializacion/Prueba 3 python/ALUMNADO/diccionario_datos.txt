@@ -1,0 +1,91 @@
+Energía Urbana | diccionario_datos.txt
+==============================================================================
+Datos ficticios para evaluación; no representan operaciones reales.
+Lecturas mensuales de enero de 2024 a diciembre de 2025.
+
+ALCANCE Y CONVENCIONES
+- periodo identifica el primer día del mes completo. Hay una sola lectura por empresa y mes. Un contrato queda sustituido cuando empieza el siguiente de esa empresa.
+- consumo_kwh es energía; pico_demanda_kw es la mayor potencia observada. potencia_contratada_kw es potencia contratada, no consumo.
+- coste_energia_eur es el coste observado antes de impuestos, con ajustes no desglosados. Los precios de tarifas son referencias: no permiten reconstruir una factura exacta ni calcular ahorros contractuales exactos.
+- superficie_m2 y num_empleados son características estables de la empresa en la muestra. energia_renovable_pct está entre 0 y 100; no mide emisiones ni eficiencia.
+
+FORMAT
+CSV UTF-8, separados por comas. Hay pequeñas inconsistencias de formato intencionadas. Los valores extremos requieren interpretación, no eliminación automática. Consulta el diccionario y el modelo relacional.
+Los identificadores son texto. Los vacíos se reservan a FK opcionales o fechas de baja abiertas. Las fechas con barras siguen día/mes/año; en consumos, mes/año. Los decimales con coma están entre comillas en el CSV.
+
+empresas.csv
+------------------------------------------------------------------------------
+Una empresa cliente.
+PK: empresa_id
+  empresa_id [texto; PK]
+    Identificador único del registro.
+  ciudad [nominal; -]
+    Ciudad donde opera la empresa.
+  sector [nominal; -]
+    Actividad económica.
+  tamano [ordinal; -]
+    Categoría ordinal de tamaño empresarial.
+    Micro < Pequeña < Mediana
+  superficie_m2 [decimal; -]
+    Superficie de actividad, en metros cuadrados.
+  num_empleados [entero; -]
+    Número de empleados.
+  horario_actividad [nominal; -]
+    Patrón habitual de apertura, no un calendario de horas exacto.
+
+contratos.csv
+------------------------------------------------------------------------------
+Una versión del contrato de una empresa.
+PK: contrato_id
+  contrato_id [texto; PK]
+    Identificador único del registro.
+  empresa_id [texto; FK]
+    Referencia a empresas.empresa_id.
+  tarifa_id [texto; FK]
+    Referencia a tarifas.tarifa_id.
+  fecha_inicio [fecha; -]
+    Primer día de vigencia; un nuevo contrato sustituye al anterior.
+  potencia_contratada_kw [decimal; -]
+    Potencia contratada en kilovatios.
+  energia_renovable_pct [decimal; -]
+    Porcentaje de origen renovable contratado, de 0 a 100.
+
+tarifas.csv
+------------------------------------------------------------------------------
+Una tarifa de referencia.
+PK: tarifa_id
+  tarifa_id [texto; PK]
+    Identificador único del registro.
+  nombre_tarifa [nominal; -]
+    Nombre comercial ficticio.
+  precio_kwh [decimal; -]
+    Precio de referencia por kilovatio-hora, en euros.
+  cuota_fija_mensual [decimal; -]
+    Cuota mensual de referencia, en euros.
+  tipo_precio [nominal; -]
+    Clasificación comercial Fijo o Variable.
+
+consumos.csv
+------------------------------------------------------------------------------
+Una lectura mensual asociada a un contrato.
+PK: lectura_id
+  lectura_id [texto; PK]
+    Identificador único del registro.
+  contrato_id [texto; FK]
+    Referencia a contratos.contrato_id.
+  periodo [fecha; -]
+    Primer día del mes al que corresponde la lectura completa.
+  consumo_kwh [decimal; -]
+    Energía total mensual, en kilovatios-hora.
+  coste_energia_eur [decimal; -]
+    Coste mensual observado antes de impuestos; incluye ajustes no desglosados.
+  pico_demanda_kw [decimal; -]
+    Mayor potencia observada durante el mes, en kilovatios.
+
+MODELO RELACIONAL
+empresas.empresa_id (1)  --  (0..N) contratos.empresa_id
+tarifas.tarifa_id (1)  --  (0..N) contratos.tarifa_id
+contratos.contrato_id (1)  --  (0..N) consumos.contrato_id
+
+PK: clave primaria. FK: clave foránea. UQ: valor único. FK?: admite vacío.
+0..N: cero o más registros. Los tipos son lógicos, tras la limpieza.
